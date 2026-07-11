@@ -1,0 +1,15 @@
+body {
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(rgba(243, 241, 234, .72), rgba(243, 241, 234, .78)),
+    url("assets/silk-wave.png");
+  background-size: cover;
+  background-position: center top;
+  background-attachment: fixed;
+}
+
+.site-header, .section-shell, footer { position: relative; }
+
+@media (max-width: 720px) {
+  body { background-attachment: scroll; background-position: 54% top; }
+}

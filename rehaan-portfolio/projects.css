@@ -1,0 +1,4 @@
+.project-links { display: flex; flex-wrap: wrap; gap: 15px; margin-top: 19px; }
+.project-links a { color: var(--ink); font: 500 .67rem 'DM Mono', monospace; text-decoration: none; text-transform: uppercase; letter-spacing: .05em; border-bottom: 1px solid var(--ink); padding-bottom: 3px; }
+.project-links a:hover { color: #719400; border-color: #719400; }
+.signs { font-family: Arial, sans-serif; background: #bdc7ff; }
