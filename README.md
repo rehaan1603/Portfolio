@@ -106,8 +106,3 @@ Or, if using VS Code, install the **Live Server** extension and click **Go Live*
 💼 LinkedIn: https://www.linkedin.com/in/rehaansiddiq-16
 
 ---
-
-
-## 📄 License
-
-This project is licensed under the MIT License.
